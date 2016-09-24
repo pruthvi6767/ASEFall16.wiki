@@ -1,7 +1,7 @@
 <h3 align="center"><img src="http://r3.vehicleservicepros.com/files/base/image/VSPC/2013/12/16x9/640x360/ase-logo_11283623.jpg" alt="Logo" width=200px></h3>
 <h1 align="center">PROJECT INCREMENT 1</h1>
 <p style="font-size: 30px"><b>Team:</b> 7<br/><b>Project Title:</b> IM WORD<br/><b>Team Members:</b><br/>
- Pruthvi Raj Redddy Chukkannagari<br/>
+ Pruthvi Raj Reddy Chukkannagari<br/>
  Santhosh Kumar Gattu<br/> 
  Bhargav Krishna Velagapudi<br/>
  Moulika Chadalavada</p>
