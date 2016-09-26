@@ -1,4 +1,4 @@
-<align="center">![ASE] (http://r3.vehicleservicepros.com/files/base/image/VSPC/2013/12/16x9/640x360/ase-logo_11283623.jpg)
+![ASE] (http://r3.vehicleservicepros.com/files/base/image/VSPC/2013/12/16x9/640x360/ase-logo_11283623.jpg)
 Welcome to the ASEFall16 wiki!
 
 #<em>*This is Lab Tutorial 4 Documentation*<em>
@@ -11,7 +11,7 @@ _IDE: Android studio_
 _Module/Framework: okhttp module for http request/response_ _REST Service: Sentigem API_
 
 
-<h3 align="center"><img/ https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/launch.jpeg" alt="Logo" height=400px></h3>
+<h3 align="center"><img src=https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/launch.jpeg" alt="Logo" height=400px></h3>
 
 ![Login ](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Login.jpeg)
 
