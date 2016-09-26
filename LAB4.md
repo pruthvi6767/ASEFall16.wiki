@@ -11,7 +11,7 @@ _IDE: Android studio_
 _Module/Framework: okhttp module for http request/response_ _REST Service: Sentigem API_
 
 
-![AppLaunchIcon](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/launch.jpeg)
+![AppLaunchIcon](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/launch.jpeg height=400px)
 
 ![Login ](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Login.jpeg)
 
