@@ -13,17 +13,17 @@ _Module/Framework: okhttp module for http request/response_ _REST Service: Senti
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/launch.jpeg" alt="Logo" height=400px></h3>
 
-![Login ](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Login.jpeg)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Login.jpeg" alt="Logo" height=400px></h3>
 
-![invalid login](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/InvalidLogin.jpg)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/InvalidLogin.jpg" alt="Logo" height=400px></h3>
 
-![userinfo](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/userlogin.jpeg)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/userlogin.jpeg" alt="Logo" height=400px></h3>
 
-![Homepage](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Home.jpeg)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Home.jpeg" alt="Logo" height=400px></h3>
 
-![posres](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Positive.jpeg)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Positive.jpeg" alt="Logo" height=400px></h3>
 
-![neures](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Neutral.jpeg)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Neutral.jpeg" alt="Logo" height=400px></h3>
 
-![negres](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Negative.jpeg)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/Negative.jpeg" alt="Logo" height=400px></h3>
 
