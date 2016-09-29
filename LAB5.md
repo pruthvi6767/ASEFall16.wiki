@@ -15,15 +15,15 @@ _Lab 5 to develop and unit test an ionic hybrid mashup application. The applicat
 
 
 
-<align center>![Landing page](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/land.JPG)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/land.JPG" alt="Logo" width=200px></h3>
 
 
-![singup](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Signup.JPG)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Signup.JPG" alt="Logo" width=200px></h3>
 
 
-![Logi](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/login.JPG)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/login.JPG" alt="Logo" width=200px></h3>
 
 
-![Home](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Home.JPG)
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Home.JPG" alt="Logo" width=200px></h3>
 
 
