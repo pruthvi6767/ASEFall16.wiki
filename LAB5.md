@@ -6,11 +6,16 @@ _Lab 5 to develop and unit test an ionic hybrid mashup application. The applicat
 
 > Mashup application developed using Ionic, AngularJs, NodeJS npm package manager, Cordova plugins and Webstorm. Testing is carried out using Karma and Jasmine. The detailed screenshots of the application are below:
 
+
+
 ![Landing page](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/land.JPG)
 
-![singup](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Singup.JPG)
+
+![singup](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Signup.JPG)
+
 
 ![Logi](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/login.JPG)
+
 
 ![Home](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Home.JPG)
 
