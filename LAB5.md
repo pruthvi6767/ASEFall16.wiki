@@ -2,7 +2,7 @@
 
 #<em>*Lab Tutorial 5 Documentation*<em>
 
-_Lab 5 to develop and unit test an ionic hybrid mashup application. The application enables the user to login/signup and to find the logo of any organization using the domain name also with an overview of the Company along with its Website, Category, Estd, Services offered._
+_Lab 5 to develop and unit test an ionic hybrid mashup application. The application enables the user to login/signup and to find the logo of any organization using the domain name with emotion analysis and an overview of the Company along with its Website, Category, Estd, Services offered._
 
 > > Mashup application developed using Ionic, AngularJs, NodeJS npm package manager, Cordova plugins and Webstorm. Testing is carried out using Karma and Jasmine. 
 > Api's used are 
