@@ -8,14 +8,7 @@ _Lab 5 to develop and unit test an ionic hybrid mashup application. The applicat
 > Api's used are 
 > 1. Fullcontact for company logo and overview using the domain name. 
 > 2. Indico.io for emotion analysis of the logo
-
-
 > The detailed screenshots of the application are below:
-
-
-
-
-
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/land.JPG" alt="Logo" width=200px></h3>
 
