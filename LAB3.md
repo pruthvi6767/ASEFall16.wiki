@@ -1,7 +1,7 @@
 ![ASE] (http://r3.vehicleservicepros.com/files/base/image/VSPC/2013/12/16x9/640x360/ase-logo_11283623.jpg)
 Welcome to the ASEFall16 wiki!
 
-#<em>*This is Lab Tutorial 3 Documentation*<em>
+#<em>*Lab Tutorial 3 Documentation*<em>
 
 **1 Create Login to your application using Social login by using any of the OAuth 2.0**
 **Service from Social Networking Service Providers like (Facebook, Google, LinkedIn,**
