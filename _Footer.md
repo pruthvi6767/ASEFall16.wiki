@@ -1,1 +1,1 @@
-<h6 align='center'> &copy; Pruthvi Raj Reddy </h6>
+<h6 align='center'> &copy; Pruthvi Raj Reddy Chukkannagari </h6>
