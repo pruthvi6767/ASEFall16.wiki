@@ -5,7 +5,9 @@
 _Lab 5 to develop and unit test an ionic hybrid mashup application. The application enables the user to login/signup and to find the logo of any organization using the domain name also with an overview of the Company along with its Website, Category, Estd, Services offered._
 
 > > Mashup application developed using Ionic, AngularJs, NodeJS npm package manager, Cordova plugins and Webstorm. Testing is carried out using Karma and Jasmine. 
-> Api's used are 1. Fullcontact for company logo and overview using the domain name. 2. Indico.io for emotion analysis of the logo
+> Api's used are 
+> 1. Fullcontact for company logo and overview using the domain name. 
+> 2. Indico.io for emotion analysis of the logo
 
 
 > The detailed screenshots of the application are below:
