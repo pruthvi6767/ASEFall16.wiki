@@ -23,11 +23,7 @@ _Lab 5 to develop and unit test an ionic hybrid mashup application. The applicat
 
 **Unit Testing Using Karma/Jasmine:**
 
-`/**
- * Created by pruthvirajreddy on 9/29/2016.
- */
-
-
+`
 describe('loginCtrl', function () {
  beforeEach(module('app'));
   var $controller;
