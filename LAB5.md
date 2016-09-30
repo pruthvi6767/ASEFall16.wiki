@@ -21,4 +21,9 @@ _Lab 5 to develop and unit test an ionic hybrid mashup application. The applicat
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/Home.JPG" alt="Logo" width=200px></h3>
 
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/kdebug.JPG"  alt="Logo" width=200px></h3>                     
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/karma.JPG"  alt="Logo" width=200px></h3>
+
+                    
+
 
