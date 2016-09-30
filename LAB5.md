@@ -23,29 +23,28 @@ _Lab 5 to develop and unit test an ionic hybrid mashup application. The applicat
 
 **Unit Testing Using Karma/Jasmine:**
 
-`
-describe('loginCtrl', function () {
- beforeEach(module('app'));
-  var $controller;
-  beforeEach(inject(function(_$controller_) {
+`describe('loginCtrl', function () {`
+ `beforeEach(module('app'));`
+  `var $controller;`
+  `beforeEach(inject(function(_$controller_) {`
 
-    $controller =_$controller_;
-  }));
+    `$controller =_$controller_;`
+  `}));`
 
-  describe('$scope.log', function () {
-    it('tests login function of loginCtrl', function () {
-      var $scope={};
-      var controller = $controller('loginCtrl',{ $scope: $scope});
-      $scope.tpaswrd1='pruthvi';
-      $scope.tsflag=false;
-      expect($scope.log(tpaswrd1)).toEqual(true);
-      expect($scope.log("undefined")).toEqual(false);
+  `describe('$scope.log', function () {`
+    `it('tests login function of loginCtrl', function () {`
+      `var $scope={};`
+      `var controller = $controller('loginCtrl',{ $scope: $scope});`
+      `$scope.tpaswrd1='pruthvi';`
+      `$scope.tsflag=false;`
+      `expect($scope.log(tpaswrd1)).toEqual(true);`
+      `expect($scope.log("undefined")).toEqual(false);`
       
-    })
+    `})`
 
-  })
-})
-`
+  `})`
+`})`
+
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/kdebug.JPG"  alt="Logo" width=400px></h3>                     
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB5/Documentation/karma.JPG"  alt="Logo" width=400px></h3>
 
