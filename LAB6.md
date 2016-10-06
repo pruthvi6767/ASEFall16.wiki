@@ -9,7 +9,7 @@ _The signup form is advanced with in-app camera/gallery browse functionality to 
 _IDE: Android studio, Google maps api,Android location manager and Camera._
 
 **WIREFRAMES**
-<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/Wireframes.jpeg" alt="Logo" width=200px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/Wireframes.png" alt="Logo" width=200px></h3>
 
 <h3 align="left"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/Signup.jpeg" alt="Logo" width=300px></h3>
 
