@@ -19,4 +19,4 @@ Welcome to the ASEFall16 wiki!
 
 **Lab5 wiki page @**   [ElderBerry](https://github.com/pruthvi6767/ASEFall16/wiki/LAB5)
 
-**Lab5 wiki page @**   [Fig](https://github.com/pruthvi6767/ASEFall16/wiki/LAB6)
+**Lab6 wiki page @**   [Fig](https://github.com/pruthvi6767/ASEFall16/wiki/LAB6)
