@@ -9,3 +9,22 @@ _The signup form is advanced with in-app camera/gallery browse functionality to 
 _IDE: Android studio, Google maps api,Android location manager and Camera._
 
 <h3 align="left"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/Signup.jpeg" alt="Logo" width=300px></h3>
+
+<h3 align="right"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/login.jpeg" alt="Logo" width=300px></h3>
+
+
+<h3 align="left"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/camera.jpeg" alt="Logo" width=300px></h3>
+
+<h3 align="right"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/adres.jpeg" alt="Logo" width=300px></h3>
+
+<h3 align="left"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/browse.jpeg" alt="Logo" width=300px></h3>
+
+<h3 align="right"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/cad.jpeg" alt="Logo" width=300px></h3>
+
+
+<h3 align="left"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/filled.jpeg" alt="Logo" width=300px></h3>
+
+
+<h3 align="right"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/map.jpeg" alt="Logo" width=300px></h3>
+<h3 align="left"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB6/Documentation/flatmarker.jpeg" alt="Logo" width=300px></h3>
+
