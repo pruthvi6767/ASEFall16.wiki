@@ -34,6 +34,12 @@ _IDE & Tools: npm manager, ionic , Webstorm, ngCordova. The social login is toke
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB7/Documentation/ylogd.JPG" alt="Logo" width=400px></h3>
 
+**Karma Unit Testing
+
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB7/Documentation/karma.JPG" alt="Logo" width=400px></h3>
+
+
+
 
 
 
