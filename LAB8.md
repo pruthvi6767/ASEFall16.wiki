@@ -6,7 +6,7 @@
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/chatpage.JPG"alt="Logo" width=600px height=350px></h3>
 
 
-<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/etog.JPG"alt="Logo" width=300px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/etog.JPG"alt="Logo" width=600px height=350px></h3>
 
 
-<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/gtoe.JPG"alt="Logo" width=300px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/gtoe.JPG"alt="Logo" width=600px height=350px></h3>
