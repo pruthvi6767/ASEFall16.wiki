@@ -3,7 +3,7 @@
 #<em>*Lab Tutorial 8 Documentation*<em>
 
 
-<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/chatpage.JPG"alt="Logo" width=300px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/chatpage.JPG"alt="Logo" width=500px height=500px></h3>
 
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/etog.JPG"alt="Logo" width=300px></h3>
