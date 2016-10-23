@@ -21,4 +21,4 @@ _Languages: Java, HTML,CSS, AngularJs, Json_
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/bth.JPG"alt="Logo" width=600px height=350px></h3>
 
-<h3 align="center"><https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/postman.JPG"alt="Logo" width=600px height=350px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB8/Documentation/postman.JPG"alt="Logo" width=600px height=350px></h3>
