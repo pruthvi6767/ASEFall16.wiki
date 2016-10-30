@@ -6,4 +6,4 @@
 
 
 
-<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/cloud.JPG"alt="Logo" width=600px height=550px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/cloud.JPG"alt="Logo" width=650px height=450px></h3>
