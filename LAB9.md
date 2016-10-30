@@ -12,3 +12,5 @@ __Json Web Service responses for car accident street info and geo location info 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/geo.JPG"alt="Logo" width=500px height=400px></h3>
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/cloud.JPG"alt="Logo" width=650px height=450px></h3>
+
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/map.JPG"alt="Logo" width=650px height=450px></h3>
