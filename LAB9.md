@@ -3,8 +3,8 @@
 #<em>*Lab Tutorial 9 Documentation*<em>
 
 __Json Web Service responses for car accident street info and geo location info using nodejs. Responses in Json from postman view:__
-<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/loc.JPG"alt="Logo" width=350px height=250px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/loc.JPG"alt="Logo" width=400px height=300px></h3>
 
-<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/geo.JPG"alt="Logo" width=350px height=250px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/geo.JPG"alt="Logo" width=400px height=300px></h3>
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB9/Documentation/cloud.JPG"alt="Logo" width=650px height=450px></h3>
