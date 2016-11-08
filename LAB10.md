@@ -2,9 +2,9 @@
 
 #<em>*Lab Tutorial10 Documentation*<em>
 
-_Web app developed for lab10 with the objective of performing the CRUD operations through mongodb and deploying to AWS. The app has simple login,signup and home pages. User can be created, retrieved update details like password and delete his account. Server side responses are tested using the postman. Nodejs is used with several modules to develop services at server side._
+_Web app developed for lab10 with the objective of performing the CRUD operations through Mongodb,Firebase and deploying to AWS. The app has simple login,signup and home pages. User can be created, retrieved update details like password and delete his account. Server side responses are tested using the postman. Nodejs is used with several modules to develop services at server side._
 _Moreover, the app also enables the user to upload a picture and browse through the gallery and delete them. In addition the app is deployed using AWS at _
-_IDE: Webstorm Languages/Framewroks: NodeJs, AngularJS, HTML,CSS ,JS._
+_IDE: Webstorm Languages/Framewroks:Firebase, NodeJs, AngularJS, HTML,CSS ,JS._
 
 
 
