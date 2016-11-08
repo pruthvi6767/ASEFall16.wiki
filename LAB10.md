@@ -32,3 +32,4 @@ _IDE: Webstorm Languages/Framewroks: NodeJs, AngularJS, HTML,CSS ,JS._
 
 
 <h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB10/Documentation/supdate.JPG"alt="Logo" width=650px height=450px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/LAB10/Documentation/delete.JPG"alt="Logo" width=650px height=450px></h3>
