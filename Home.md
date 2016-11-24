@@ -3,7 +3,7 @@
 Welcome to the ASEFall16 wiki!
 
 # **This wiki page is one stop for all the Advanced Software Engineering tutorial and project documentation**
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Linkedin_icon.svg/2000px-Linkedin_icon.svg.png" width="20px" height="20px"><a class="LI-simple-link" href='https://www.linkedin.com/in/pruthvi-raj-reddy-chukkannagari-670a0a56?trk=profile-badge'>Pruthvi Raj Reddy Chukkannagari LinkedIn Profile</a>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Linkedin_icon.svg/2000px-Linkedin_icon.svg.png" width="20px" height="20px"><a class="LI-simple-link" href='https://www.linkedin.com/in/pruthvi-raj-reddy-chukkannagari-670a0a56?trk=profile-badge'> Pruthvi Raj Reddy Chukkannagari LinkedIn Profile</a>
 
 **Lab Submission Wiki links:**
 
