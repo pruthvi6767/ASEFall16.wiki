@@ -20,3 +20,11 @@ Welcome to the ASEFall16 wiki!
 **Lab5 wiki page @**   [ElderBerry](https://github.com/pruthvi6767/ASEFall16/wiki/LAB5)
 
 **Lab6 wiki page @**   [Fig](https://github.com/pruthvi6767/ASEFall16/wiki/LAB6)
+
+**Lab7 wiki page @**   [Grape](https://github.com/pruthvi6767/ASEFall16/wiki/LAB7)
+
+**Lab8 wiki page @**   [HoneyDew](https://github.com/pruthvi6767/ASEFall16/wiki/LAB8)
+
+**Lab9 wiki page @**   [ItaPalm](https://github.com/pruthvi6767/ASEFall16/wiki/LAB9)
+
+**Lab10 wiki page @**   [Jujube](https://github.com/pruthvi6767/ASEFall16/wiki/LAB10)
