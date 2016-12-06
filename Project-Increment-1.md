@@ -1,4 +1,4 @@
-<h3 align="center"><img src="http://r3.vehicleservicepros.com/files/base/image/VSPC/2013/12/16x9/640x360/ase-logo_11283623.jpg" alt="Logo" width=200px></h3>
+<h3 align="center"><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_4/Documentation/Screen%20shots/projlogo.jpg" alt="Logo" width=100px></h3>
 <h1 align="center">PROJECT INCREMENT 1</h1>
 <p style="font-size: 30px"><b>Team:</b> 7<br/><b>Project Title:</b> IM WORD<br/><b>Team Members:</b><br/>
  Pruthvi Raj Reddy Chukkannagari<br/>
